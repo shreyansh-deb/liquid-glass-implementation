@@ -1,0 +1,31 @@
+{
+  "name": "liquid-glass-implementation",
+  "displayName": "AppKit Liquid Glass Implementation",
+  "version": "1.0.0",
+  "description": "Apple macOS AppKit Liquid Glass Agent Skill & slash commands (/liquid-glass) \u2014 NSGlassEffectView, NSGlassEffectContainerView, fluid effect merging, tintColor, cornerRadius, NSToolbar & hover tracking. Auto-activates on 'liquid glass implementation'.",
+  "logo": "assets/hero-banner.png",
+  "suggestedPrompts": [
+    "Liquid glass implementation for a macOS AppKit NSWindow toolbar and floating controls",
+    "/liquid-glass Wrap multiple NSGlassEffectView panels in an NSGlassEffectContainerView with smooth merging",
+    "Convert this custom macOS NSButton into an interactive hover-tinted NSGlassEffectView"
+  ],
+  "author": {
+    "name": "shreyansh-deb",
+    "url": "https://github.com/shreyansh-deb"
+  },
+  "keywords": [
+    "liquid-glass",
+    "appkit",
+    "macos",
+    "swift",
+    "xcode-26",
+    "apple-design",
+    "antigravity-skill",
+    "claude-code",
+    "codex-skills",
+    "agent-skills"
+  ],
+  "homepage": "https://github.com/shreyansh-deb/liquid-glass-implementation",
+  "repository": "https://github.com/shreyansh-deb/liquid-glass-implementation",
+  "license": "MIT"
+}

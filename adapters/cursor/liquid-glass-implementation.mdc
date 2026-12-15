@@ -1,0 +1,14 @@
+---
+description: Implement Apple Liquid Glass design in macOS AppKit apps using NSGlassEffectView, NSGlassEffectContainerView, cornerRadius, tintColor, NSToolbar, and pointer tracking. Activate on 'liquid glass implementation' or AppKit glass UI tasks.
+globs: **/*.swift
+alwaysApply: false
+---
+
+# AppKit Liquid Glass Implementation Rules
+
+Follow `skills/liquid-glass-implementation/SKILL.md` and `skills/liquid-glass-implementation/references/appkit-liquid-glass.md`:
+
+- Embed glass content strictly inside `glassView.contentView` (never rely on arbitrary subviews for z-ordering inside `NSGlassEffectView`).
+- Wrap sibling `NSGlassEffectView` elements inside `NSGlassEffectContainerView` with tuned `spacing` (`0` default batches passes; e.g., `40.0` triggers fluid frame merging over `0.5s easeInEaseOut`).
+- Customize with subtle low-alpha `tintColor` (`~0.2–0.3`), intentional `cornerRadius`, and pointer-responsive hover animations (`NSTrackingArea` + `NSAnimationContext.runAnimationGroup` `.animator()`).
+- Budget GPU passes carefully: reserve Liquid Glass chrome for key surfaces (`NSToolbar`, floating controls, focal buttons).
